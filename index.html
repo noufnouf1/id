@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Security Alert</title>
+  <style>
+    body {
+      background-color: black;
+      color: #00ff00;
+      font-family: monospace;
+      text-align: center;
+      padding-top: 100px;
+    }
+
+    h1 {
+      font-size: 40px;
+      animation: blink 1s infinite;
+    }
+
+    @keyframes blink {
+      0% { opacity: 1; }
+      50% { opacity: 0; }
+      100% { opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>⚠ YOUR DEVICE HAS BEEN HACKED ⚠</h1>
+  <p>Accessing files...</p>
+  <p>Uploading data...</p>
+  <p id="countdown"></p>
+
+  <script>
+    let seconds = 10;
+    let countdown = document.getElementById("countdown");
+
+    setInterval(() => {
+      countdown.textContent = "System shutdown in " + seconds + " seconds...";
+      seconds--;
+    }, 1000);
+  </script>
+
+</body>
+</html>
